@@ -1,0 +1,273 @@
+/* ==========================================================================
+   tokens.css — Accessible Design Tokens (WCAG 2.2 AA / EN 301 549 / EAA)
+   --------------------------------------------------------------------------
+   - Single source of truth for color, typography, spacing, and motion.
+   - Colors utilize light-dark(): natively respects prefers-color-scheme
+     and allows manual theme overrides via [data-theme="light|dark"] on <html>.
+   - Raw hex/rgb/hsl colors are disallowed in component styling: always use var(--color-*).
+   ========================================================================== */
+
+/* @a11y-pairs
+   # regular text (WCAG 1.4.3) -> 4.5:1
+   --color-text            on --color-bg              4.5
+   --color-text            on --color-surface         4.5
+   --color-text-muted      on --color-bg              4.5
+   --color-text-muted      on --color-surface         4.5
+   --color-link            on --color-bg              4.5
+   --color-link            on --color-surface         4.5
+   --color-on-primary      on --color-primary         4.5
+   --color-on-primary      on --color-primary-hover   4.5
+   --color-text-disabled   on --color-bg              4.5
+   # status messages (text) on their background and base background
+   --color-error           on --color-error-bg        4.5
+   --color-warning         on --color-warning-bg      4.5
+   --color-success         on --color-success-bg      4.5
+   --color-info            on --color-info-bg         4.5
+   --color-error           on --color-bg              4.5
+   --color-warning         on --color-bg              4.5
+   --color-success         on --color-bg              4.5
+   --color-info            on --color-bg              4.5
+   --color-text            on --color-error-bg        4.5
+   --color-text            on --color-warning-bg      4.5
+   --color-text            on --color-success-bg      4.5
+   --color-text            on --color-info-bg         4.5
+   # non-text UI components: input borders, buttons, focus rings (WCAG 1.4.11) -> 3.0:1
+   --color-border-input    on --color-bg              3
+   --color-border-input    on --color-surface         3
+   --color-primary         on --color-bg              3
+   --color-primary         on --color-surface         3
+   --color-focus-ring      on --color-bg              3
+   --color-focus-ring      on --color-surface         3
+   --color-focus-ring      on --color-focus-halo      3
+   --color-error           on --color-surface         3
+*/
+
+:root {
+  color-scheme: light dark;
+
+  /* ========================================================================
+     TIER 1 & 2: Semantic Accessible Tokens (Slate + Sky + Indigo Palette)
+     ======================================================================== */
+  /* ---------- Surfaces (Slate 50/White in Light, Slate 950/900 in Dark) ---------- */
+  --color-bg:               light-dark(#f8fafc, #020617);
+  --color-surface:          light-dark(#ffffff, #0f172a);
+  --color-surface-elevated: light-dark(#f1f5f9, #1e293b);
+
+  /* ---------- Typography (Slate 900/600 in Light, Slate 100/400 in Dark) ---------- */
+  --color-text:             light-dark(#0f172a, #f1f5f9);
+  --color-text-muted:       light-dark(#475569, #94a3b8);
+  --color-text-disabled:    light-dark(#52627a, #94a3b8);
+  --color-link:             light-dark(#0369a1, #38bdf8);
+
+  /* ---------- Primary Action (Sky 700 in Light, Sky 400 in Dark) ---------- */
+  --color-primary:          light-dark(#0369a1, #38bdf8);
+  --color-primary-hover:    light-dark(#075985, #7dd3fc);
+  --color-on-primary:       light-dark(#ffffff, #020617);
+
+  /* ---------- Secondary Accent (Indigo 600 in Light, Indigo 400 in Dark) ---------- */
+  --color-accent:           light-dark(#4f46e5, #818cf8);
+  --color-accent-hover:     light-dark(#4338ca, #a5b4fc);
+  --color-on-accent:        light-dark(#ffffff, #020617);
+
+  /* ---------- Borders (Slate, non-text >= 3:1 for input) ---------- */
+  --color-border-input:     light-dark(#64748b, #64748b);
+  --color-border-subtle:    light-dark(#e2e8f0, #1e293b);
+  --color-border-strong:    light-dark(#cbd5e1, #334155);
+
+  /* ---------- Focus (dual ring: halo + outline) ---------- */
+  --color-focus-ring:       light-dark(#0284c7, #38bdf8);
+  --color-focus-halo:       light-dark(#f8fafc, #020617);
+
+  /* ---------- States (WCAG 1.4.1 & CVD DeltaE >= 12) ---------- */
+  --color-error:            light-dark(#b0174f, #ffb4ab);
+  --color-error-bg:         light-dark(#fce8ee, #3b1512);
+  --color-warning:          light-dark(#8a4b00, #f2d16b);
+  --color-warning-bg:       light-dark(#fff4e0, #2e260a);
+  --color-success:          light-dark(#006a6a, #5cd6e0);
+  --color-success-bg:       light-dark(#e0f4f4, #0b2a2d);
+  --color-info:             light-dark(#5b3cc4, #c5b3ff);
+  --color-info-bg:          light-dark(#efeafc, #221a3d);
+
+  /* ---------- Ecosystem Theme Bridge (shadcn/ui & Radix compatibility) ---- */
+  --background:             var(--color-bg);
+  --foreground:             var(--color-text);
+  --card:                   var(--color-surface);
+  --card-foreground:        var(--color-text);
+  --muted:                  var(--color-surface);
+  --muted-foreground:       var(--color-text-muted);
+  --primary:                var(--color-primary);
+  --primary-foreground:     var(--color-on-primary);
+  --accent:                 var(--color-accent);
+  --accent-foreground:      var(--color-on-accent);
+  --border:                 var(--color-border-subtle);
+  --input:                  var(--color-border-input);
+  --ring:                   var(--color-focus-ring);
+  --destructive:            var(--color-error);
+
+  /* ========================================================================
+     TIER 3: Dynamic Tailwind Scale Channels (Slate, Sky, Indigo, Statuses)
+     ======================================================================== */
+  /* Neutral Scale (Slate) */
+  --scale-neutral-50:   248 250 252; /* #f8fafc */
+  --scale-neutral-100:  241 245 249; /* #f1f5f9 */
+  --scale-neutral-200:  226 232 240; /* #e2e8f0 */
+  --scale-neutral-300:  203 213 225; /* #cbd5e1 */
+  --scale-neutral-400:  148 163 184; /* #94a3b8 */
+  --scale-neutral-500:  100 116 139; /* #64748b */
+  --scale-neutral-600:  71 85 105;   /* #475569 */
+  --scale-neutral-700:  51 65 85;    /* #334155 */
+  --scale-neutral-800:  30 41 59;    /* #1e293b */
+  --scale-neutral-850:  22 32 50;    /* #162032 */
+  --scale-neutral-900:  15 23 42;    /* #0f172a */
+  --scale-neutral-950:  2 6 23;      /* #020617 */
+
+  /* Primary Scale (Sky) */
+  --scale-primary-50:   240 249 255; /* #f0f9ff */
+  --scale-primary-100:  224 242 254; /* #e0f2fe */
+  --scale-primary-200:  186 230 253; /* #bae6fd */
+  --scale-primary-300:  125 211 252; /* #7dd3fc */
+  --scale-primary-400:  56 189 248;  /* #38bdf8 */
+  --scale-primary-500:  14 165 233;  /* #0ea5e9 */
+  --scale-primary-600:  2 132 199;   /* #0284c7 */
+  --scale-primary-700:  3 105 161;   /* #0369a1 */
+  --scale-primary-800:  7 89 133;    /* #075985 */
+  --scale-primary-900:  12 74 110;   /* #0c4a6e */
+  --scale-primary-950:  8 47 73;     /* #082f49 */
+
+  /* Accent Scale (Indigo) */
+  --scale-accent-50:    238 242 255; /* #eef2ff */
+  --scale-accent-100:   224 231 255; /* #e0e7ff */
+  --scale-accent-200:   199 210 254; /* #c7d2fe */
+  --scale-accent-300:   165 180 252; /* #a5b4fc */
+  --scale-accent-400:   129 140 248; /* #818cf8 */
+  --scale-accent-500:   99 102 241;  /* #6366f1 */
+  --scale-accent-600:   79 70 229;   /* #4f46e5 */
+  --scale-accent-700:   67 56 202;   /* #4338ca */
+  --scale-accent-800:   55 48 163;   /* #3730a3 */
+  --scale-accent-900:   49 46 129;   /* #312e81 */
+  --scale-accent-950:   30 27 75;    /* #1e1b4b */
+
+  /* Success Scale (Emerald) */
+  --scale-success-50:   236 253 245;
+  --scale-success-100:  209 250 229;
+  --scale-success-200:  167 243 208;
+  --scale-success-300:  110 231 183;
+  --scale-success-400:  52 211 153;
+  --scale-success-500:  16 185 129;
+  --scale-success-600:  5 150 105;
+  --scale-success-700:  4 120 87;
+  --scale-success-800:  6 95 70;
+  --scale-success-900:  6 78 59;
+  --scale-success-950:  2 44 34;
+
+  /* Warning Scale (Amber) */
+  --scale-warning-50:   255 251 235;
+  --scale-warning-100:  254 243 199;
+  --scale-warning-200:  253 230 138;
+  --scale-warning-300:  252 211 77;
+  --scale-warning-400:  251 191 36;
+  --scale-warning-500:  245 158 11;
+  --scale-warning-600:  217 119 6;
+  --scale-warning-700:  180 83 9;
+  --scale-warning-800:  146 64 14;
+  --scale-warning-900:  120 53 15;
+  --scale-warning-950:  69 26 3;
+
+  /* Danger Scale (Rose) */
+  --scale-danger-50:    255 241 242;
+  --scale-danger-100:   255 228 230;
+  --scale-danger-200:   254 205 211;
+  --scale-danger-300:   253 164 175;
+  --scale-danger-400:   251 113 133;
+  --scale-danger-500:   244 63 94;
+  --scale-danger-600:   225 29 72;
+  --scale-danger-700:   190 18 60;
+  --scale-danger-800:   159 18 57;
+  --scale-danger-900:   136 19 55;
+  --scale-danger-950:   76 5 25;
+
+  /* ---------- Interactive Component Effect & Shadow Tokens ---------- */
+  --shadow-card:             0 1px 3px 0 light-dark(rgba(15, 23, 42, 0.06), rgba(0, 0, 0, 0.4));
+  --shadow-glow-cyan:        0 0 25px rgba(6, 182, 212, 0.35);
+  --shadow-glow-cyan-strong: 0 0 35px rgba(6, 182, 212, 0.55);
+  --spotlight-color:         rgba(14, 165, 233, 0.16);
+  --spotlight-beam:          rgba(56, 189, 248, 0.08);
+  --glare-color:             rgba(255, 255, 255, 0.14);
+  --glare-border:            rgba(56, 189, 248, 0.4);
+  --ripple-light:            rgba(255, 255, 255, 0.35);
+  --ripple-dark:             rgba(148, 163, 184, 0.25);
+  --selection-bg:            rgba(14, 165, 233, 0.3);
+
+  /* ---------- Typography Scales ---------- */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: var(--font-sans);
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.6vw, 1.625rem);
+  --text-2xl: clamp(1.75rem, 1.45rem + 1vw, 2.25rem);
+  --leading-body: 1.5;
+  --leading-tight: 1.25;
+
+  /* ---------- Spacing ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* ---------- Shapes ---------- */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --border-width-input: 2px;
+  --border-width-invalid: 3px;
+
+  /* ---------- Focus Dimensions ---------- */
+  --focus-width: 3px;
+  --focus-offset: 3px;
+
+  /* ---------- Touch Targets ---------- */
+  --target-min: 2.75rem;
+
+  /* ---------- Layout ---------- */
+  --content-max: 72rem;
+  --measure: 70ch;
+  --sticky-offset: 5rem;
+
+  /* ---------- Motion ---------- */
+  --motion-fast: 150ms;
+  --motion-base: 250ms;
+  --motion-slow: 400ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root[data-theme="light"],
+html[data-theme="light"],
+html:not(.dark) {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"],
+html[data-theme="dark"],
+html.dark {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0.01ms;
+    --motion-base: 0.01ms;
+    --motion-slow: 0.01ms;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --color-text-muted: var(--color-text);
+    --color-border-input: light-dark(#334155, #cbd5e1);
+    --border-width-input: 3px;
+  }
+}

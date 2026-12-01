@@ -1,0 +1,239 @@
+COMMERCIAL SOFTWARE LICENSE AGREEMENT (FREEMIUM + PAID SUITE)
+ACUERDO DE LICENCIA COMERCIAL DE SOFTWARE (STARTER GRATUITO + SUITE DE PAGO)
+
+Product / Producto: Interaction Kit / Micro-Interactions Kit (40+ Accessible UI Components)
+Licensor / Titular: Badean Digital Studio (https://badean.gumroad.com)
+Copyright (c) 2026 Badean Digital Studio. All rights reserved / Todos los derechos reservados.
+
+================================================================================
+IMPORTANT / IMPORTANTE:
+By downloading, purchasing, copying, or using any part of the source code,
+components, styles, or documentation included in this package (the "Software"),
+you ("Licensee") agree to be legally bound by the terms of this Agreement.
+If you do not agree, do not download, install, or use the Software.
+
+Al descargar, comprar, copiar o utilizar cualquier parte del código fuente,
+componentes, estilos o documentación incluidos en este paquete (el "Software"),
+aceptas quedar legalmente vinculado por los términos de este Acuerdo. Si no
+estás de acuerdo, no descargues, instales ni utilices el Software.
+================================================================================
+
+--------------------------------------------------------------------------------
+1. OWNERSHIP & GRANT OF LICENSE / PROPIEDAD Y CONCESIÓN DE LICENCIA
+--------------------------------------------------------------------------------
+[EN]
+The Software is licensed, NOT sold. Badean Digital Studio retains 100% of all
+right, title, copyright, and intellectual property in and to the Software.
+Licensor grants you a non-exclusive, non-transferable, non-sublicensable,
+revocable license strictly limited to the scope of the Tier below:
+- Free Starter Components (Section 2): ONLY the 2 explicitly named button
+  components are free to use.
+- Paid Pro Components (Section 3): ALL other components, styles, showcases,
+  and assets in the kit require a valid paid Gumroad license.
+
+[ES]
+El Software se licencia, NO se vende. Badean Digital Studio conserva el 100% de
+la propiedad, titularidad, derechos de autor y propiedad intelectual sobre el
+Software. El Titular te concede una licencia no exclusiva, intransferible, no
+sublicenciable y revocable limitada estrictamente al alcance del plan aplicable:
+- Componentes Starter Gratuitos (Sección 2): ÚNICAMENTE los 2 componentes de
+  botón nombrados expresamente son de uso gratuito.
+- Componentes Pro de Pago (Sección 3): TODOS los demás componentes, estilos,
+  ejemplos y recursos del kit requieren una licencia de pago válida en Gumroad.
+
+--------------------------------------------------------------------------------
+2. FREE STARTER EDITION (2 COMPONENTS ONLY — GRATIS)
+   EDICIÓN STARTER GRATUITA (SOLO 2 COMPONENTES)
+--------------------------------------------------------------------------------
+The Free Starter License applies EXCLUSIVELY to the following two (2) files:
+La Licencia Starter Gratuita aplica EXCLUSIVAMENTE a los siguientes dos (2) archivos:
+  1. DownloadButton  (src/components/ui/buttons/DownloadButton.tsx)
+  2. MagneticButton  (src/components/ui/buttons/MagneticButton.tsx)
+
+PERMITTED (ONLY FOR THESE 2 FREE COMPONENTS) / PERMITIDO (SOLO ESTOS 2 BOTONES):
+- Free use in unlimited personal, educational, portfolio, and commercial
+  End Products (websites, apps, SaaS, or client projects).
+- Full modification and styling to match your End Product.
+- Inclusion inside a public portfolio or demo repository is permitted ONLY for
+  these 2 specific files, provided attribution to Badean Digital Studio is kept.
+
+NOT PERMITTED (EVEN FOR THE 2 FREE COMPONENTS) / NO PERMITIDO:
+- Reselling, sublicensing, or redistributing these 2 components as standalone
+  paid or free assets, npm packages, or resources.
+- Packaging or including them in competing UI kits, component libraries,
+  marketplace themes, or commercial starter boilerplates.
+
+--------------------------------------------------------------------------------
+3. PAID LICENSE TIERS — ALL REMAINING COMPONENTS (38+ PRO COMPONENTS)
+   PLANES DE LICENCIA DE PAGO — TODOS LOS DEMÁS COMPONENTES (38+ COMPONENTES PRO)
+--------------------------------------------------------------------------------
+Every component in this kit OTHER THAN DownloadButton.tsx and MagneticButton.tsx
+is a PAID commercial asset requiring a valid Gumroad purchase.
+
+A) STANDARD LICENSE (Solo / 1 Individual Developer)
+   LICENCIA ESTÁNDAR (1 Desarrollador Individual)
+--------------------------------------------------------------------------------
+Valid for ONE (1) single individual developer.
+
+PERMITTED / PERMITIDO:
+- Use of the full 40+ component suite in unlimited personal, educational, or
+  non-commercial projects.
+- Use in ONE (1) commercial End Product (one SaaS application, one commercial
+  website, one internal business app, or one single end-client project).
+- Modify, adapt, and style the source code to fit the permitted End Product.
+
+NOT PERMITTED / NO PERMITIDO:
+- Sharing the paid components with other developers, contractors, or team members.
+- Using the paid components across multiple commercial clients or multiple
+  commercial SaaS products (requires upgrading to the Commercial License or
+  purchasing an additional Standard License for each new commercial client/product).
+
+B) COMMERCIAL LICENSE (Teams, Startups & Agencies)
+   LICENCIA COMERCIAL (Equipos, Startups y Agencias)
+--------------------------------------------------------------------------------
+Valid for one legal company, startup, studio, or agency and its internal team.
+
+PERMITTED / PERMITIDO:
+- Use of the full 40+ component suite by multiple developers employed by or
+  directly contracted under the same organization / legal entity.
+- Use in UNLIMITED commercial End Products, proprietary SaaS platforms, internal
+  enterprise tools, and UNLIMITED end-client projects.
+- Delivering compiled/deployed End Products to clients, provided the client does
+  not extract, resell, or redistribute the standalone Software source files.
+- Full modification and customization of the source code for any permitted project.
+
+NOT PERMITTED / NO PERMITIDO:
+- Violating any Universal Restriction in Section 4 below.
+- Sharing the license across separate legal entities, affiliate agencies, or
+  third parties outside the purchasing organization.
+
+--------------------------------------------------------------------------------
+4. STRICT UNIVERSAL RESTRICTIONS (APPLICABLE TO ALL LICENSES)
+   RESTRICCIONES ESTRICTAS Y UNIVERSALES (APLICABLES A TODAS LAS LICENCIAS)
+--------------------------------------------------------------------------------
+Regardless of the License Tier (Free Starter, Standard, or Commercial), you are
+STRICTLY PROHIBITED from:
+
+[EN]
+a) NO RESALE OR REDISTRIBUTION: You may not resell, sublicense, rent, lease,
+   lend, gift, assign, publish, or redistribute any part of the Software (in
+   original or modified form) as a standalone product, npm package, asset pack,
+   or library.
+b) NO PUBLIC REPOSITORIES FOR PAID COMPONENTS: You may not upload, commit, or
+   expose ANY paid component (any file other than DownloadButton.tsx and
+   MagneticButton.tsx) in public repositories (GitHub, GitLab, Bitbucket,
+   CodeSandbox, StackBlitz, public CDNs, or public package registries). Every
+   repository storing paid component files MUST remain strictly PRIVATE.
+c) NO COMPETING PRODUCTS: You may not use any component (free or paid) to build,
+   market, sell, or freely distribute competing products — including UI kits,
+   micro-interaction libraries, component libraries, design systems, template
+   marketplaces, themes, website builders, or commercial starter boilerplates
+   where the UI components represent a primary value proposition.
+d) NO PUBLIC AI TRAINING OR DATASET REDISTRIBUTION: You may not include the
+   paid source code in public datasets, open component registries, or third-party
+   AI model training corpora that redistribute or expose the source code.
+
+[ES]
+a) PROHIBIDA LA REVENTA O REDISTRIBUCIÓN: No puedes revender, sublicenciar,
+   alquilar, prestar, donar, ceder, publicar ni redistribuir ninguna parte del
+   Software (en su forma original o modificada) como producto independiente,
+   paquete npm, pack de recursos o librería.
+b) PROHIBIDOS LOS REPOSITORIOS PÚBLICOS PARA COMPONENTES DE PAGO: Está
+   estrictamente prohibido subir, publicar o exponer CUALQUIER componente de pago
+   (todo archivo distinto a DownloadButton.tsx y MagneticButton.tsx) en
+   repositorios públicos (GitHub, GitLab, Bitbucket, CodeSandbox, StackBlitz,
+   CDNs públicos o registros públicos). Todo repositorio que contenga archivos
+   de pago DEBE ser estrictamente PRIVADO.
+c) PROHIBIDOS LOS PRODUCTOS COMPETIDORES: No puedes usar ningún componente
+   (gratuito o de pago) para crear, comercializar ni distribuir gratuitamente
+   productos competidores — incluyendo kits de UI, librerías de micro-interacciones,
+   sistemas de diseño, plantillas de marketplace, temas, constructores web o
+   boilerplates comerciales donde los componentes sean parte del valor principal.
+d) PROHIBIDO EL ENTRENAMIENTO PÚBLICO DE IA O DATASETS: No puedes incluir el
+   código fuente de pago en datasets públicos, registros abiertos de componentes
+   ni conjuntos de entrenamiento de modelos de IA de terceros que redistribuyan
+   o expongan el código fuente.
+
+--------------------------------------------------------------------------------
+5. ACCESSIBILITY & REGULATORY COMPLIANCE RESPONSIBILITY
+   RESPONSABILIDAD SOBRE ACCESIBILIDAD Y CUMPLIMIENTO NORMATIVO
+--------------------------------------------------------------------------------
+[EN]
+While the Software is engineered following WCAG 2.2 Level AA and European
+Accessibility Act (EAA / Directive EU 2019/882) best practices, the Licensor
+does NOT provide legal advice or guarantee regulatory certification of
+Licensee's final application. Licensee is solely responsible for auditing,
+testing, and ensuring full legal and accessibility compliance of their complete
+production website or application, custom styling, content, and integrations.
+
+[ES]
+Aunque el Software está diseñado siguiendo buenas prácticas de ingeniería de
+WCAG 2.2 Nivel AA y del Acta Europea de Accesibilidad (EAA / Directiva UE
+2019/882), el Titular NO ofrece asesoría legal ni garantiza la certificación
+regulatoria de la aplicación final del Licenciatario. El Licenciatario es el
+único responsable de auditar, probar y garantizar el cumplimiento legal y de
+accesibilidad completo de su sitio web o aplicación en producción, sus estilos
+personalizados, contenidos e integraciones.
+
+--------------------------------------------------------------------------------
+6. DIGITAL DELIVERY & REFUND POLICY / ENTREGA DIGITAL Y REEMBOLSOS
+--------------------------------------------------------------------------------
+[EN]
+Because the paid Software consists of immediately downloadable, non-returnable
+source code, all paid sales are final once downloaded, except where required by
+applicable mandatory consumer law or in the case of a verifiable technical
+defect that Licensor cannot resolve within a reasonable timeframe.
+
+[ES]
+Dado que el Software de pago consiste en código fuente descargable de forma
+inmediata e irrevocable, todas las ventas son definitivas una vez descargado el
+archivo, salvo en los casos exigidos por la ley aplicable de protección al
+consumidor o ante un defecto técnico verificable que el Titular no pueda
+resolver en un plazo razonable.
+
+--------------------------------------------------------------------------------
+7. TERMINATION / TERMINACIÓN
+--------------------------------------------------------------------------------
+[EN]
+Any breach of this Agreement automatically and immediately terminates your
+license to use the Software without refund. Upon termination, you must cease
+all use of the Software and destroy all copies in your possession. Licensor
+reserves all legal remedies for copyright and intellectual property infringement.
+
+[ES]
+Cualquier incumplimiento de este Acuerdo cancelará de forma inmediata y
+automática tu licencia de uso sin derecho a reembolso. Tras la terminación,
+deberás cesar todo uso del Software y eliminar todas las copias en tu poder. El
+Titular se reserva todas las acciones legales por infracción de derechos de
+autor y propiedad intelectual.
+
+--------------------------------------------------------------------------------
+8. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   DESCARGO DE GARANTÍAS Y LIMITACIÓN DE RESPONSABILIDAD
+--------------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, REGULATORY COMPLIANCE, AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL BADEAN DIGITAL STUDIO OR ITS AUTHORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING LOSS OF PROFITS, DATA LOSS, BUSINESS INTERRUPTION, OR REGULATORY
+FINES) ARISING IN ANY WAY OUT OF THE USE OR INABILITY TO USE THE SOFTWARE, EVEN
+IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. TO THE MAXIMUM EXTENT PERMITTED
+BY APPLICABLE LAW, LICENSOR'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT
+SHALL NEVER EXCEED THE ACTUAL AMOUNT PAID BY LICENSEE FOR THE SOFTWARE ON
+GUMROAD (WHICH IS USD $0.00 FOR THE FREE STARTER EDITION).
+
+--------------------------------------------------------------------------------
+9. THIRD-PARTY DEPENDENCIES / DEPENDENCIAS DE TERCEROS
+--------------------------------------------------------------------------------
+Peer dependencies installed separately by the Licensee (such as React, Next.js,
+Tailwind CSS, and Framer Motion) remain governed by their respective open-source
+licenses. This Agreement applies exclusively to the original source code,
+styles, and documentation created by Badean Digital Studio.
+
+--------------------------------------------------------------------------------
+CONTACT / CONTACTO
+--------------------------------------------------------------------------------
+For Enterprise / Custom licensing or inquiries:
+Badean Digital Studio — https://badean.gumroad.com
